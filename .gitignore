@@ -1,0 +1,24 @@
+# Local development
+.vercel/
+.openai/
+.env
+.env.*
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# Keep artwork, working copies and exports out of Git
+*.strata
+*.psd
+*.mp4
+*.webm
+*.mov
+*.zip
+*.bundle
+artwork/
+exports/
+
+# Reconstructed by scripts/prepare.mjs
+/dist/skyline.png
+/dist/first.webp

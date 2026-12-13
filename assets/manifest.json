@@ -1,0 +1,10 @@
+{
+  "first.webp": {
+    "sha256": "b11f838877bdf1c0a04485c255a200a32084d78adeca6c5539595dfedbc3e7c4",
+    "parts": 3
+  },
+  "skyline.png": {
+    "sha256": "b9c71de63729671a11f105849e2ccfd9e92c2c469748ba98bbd79cc73d37e58d",
+    "parts": 26
+  }
+}
